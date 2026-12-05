@@ -18,6 +18,7 @@
 ## [Flora](#screensaver:Flora)
 ## `ca` [Caustics](#screensaver:Caustics)
 ## [Alien](#screensaver:Alien)
+## [Aquarelle](#screensaver:Aquarelle)
 ## [Random](#screensaver:Random)
 
 ---

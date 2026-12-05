@@ -215,6 +215,10 @@
 - url: extras/alien/index.html
 - screens: 2
 
+## Aquarelle
+- url: extras/aquarelle/index.html
+- screens: 2
+
 ## Random
 - Matrix
 - Lightning
@@ -241,6 +245,7 @@
 - Caustics
 - Florilegium
 - Alien
+- Aquarelle
 
 # 8 ball
 ## 8

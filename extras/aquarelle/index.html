@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquarelle — Kubelka-Munk Watercolor</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f5efe4;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    }
+    #aquarelleCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: default;
+    }
+    #dropOverlay {
+      position: fixed;
+      inset: 16px;
+      border: 2px dashed rgba(82, 98, 128, 0.65);
+      border-radius: 16px;
+      background: rgba(250, 246, 238, 0.86);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 500;
+      color: #364156;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+    #dropOverlay.visible {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="aquarelleCanvas"></canvas>
+  <div id="dropOverlay">Drop any photo (.jpg/.png) or .strokes.json to paint live</div>
+
+  <!-- Optional ONNX Runtime Web (Path A) + Pure-JS Hybrid K-M Wash Planner (Path B) -->
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0/dist/ort.min.js" defer></script>
+  <script src="photos/manifest.js"></script>
+  <script src="hybrid.js"></script>
+  <script src="aquarelle.js" defer></script>
+</body>
+</html>

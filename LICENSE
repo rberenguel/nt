@@ -1,6 +1,12 @@
 MIT License
 
-Copyright (c) 2024 Ruben Berenguel
+This MIT License applies to the source code and author-created files in this repository,
+excluding the original hand-drawn artwork under `extras/aquarelle/photos/`, which is governed
+by `extras/aquarelle/photos/LICENSE` (All Rights Reserved). Any third-party images or media
+referenced or bundled in background collections remain subject to their respective owners'
+copyrights and licenses.
+
+Copyright (c) 2024-2026 Ruben Berenguel
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

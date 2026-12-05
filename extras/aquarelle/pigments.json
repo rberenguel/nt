@@ -1,0 +1,89 @@
+{
+  "paper": {
+    "name": "Arches 300gsm Cold-Press",
+    "reflectance": [0.972, 0.956, 0.922]
+  },
+  "pigments": [
+    {
+      "id": "french_ultramarine",
+      "name": "French Ultramarine",
+      "code": "PB29",
+      "rw": [0.11, 0.21, 0.72],
+      "rb": [0.025, 0.045, 0.19],
+      "granulation": 0.75,
+      "opaque": false
+    },
+    {
+      "id": "phthalo_blue",
+      "name": "Phthalo Blue",
+      "code": "PB15:3",
+      "rw": [0.05, 0.42, 0.76],
+      "rb": [0.012, 0.085, 0.17],
+      "granulation": 0.15,
+      "opaque": false
+    },
+    {
+      "id": "hansa_yellow",
+      "name": "Hansa Yellow",
+      "code": "PY97",
+      "rw": [0.95, 0.86, 0.10],
+      "rb": [0.22, 0.18, 0.025],
+      "granulation": 0.12,
+      "opaque": false
+    },
+    {
+      "id": "yellow_ochre",
+      "name": "Yellow Ochre",
+      "code": "PY43",
+      "rw": [0.85, 0.64, 0.20],
+      "rb": [0.40, 0.27, 0.075],
+      "granulation": 0.55,
+      "opaque": false
+    },
+    {
+      "id": "alizarin_crimson",
+      "name": "Alizarin Crimson",
+      "code": "PR83",
+      "rw": [0.74, 0.10, 0.19],
+      "rb": [0.16, 0.022, 0.042],
+      "granulation": 0.18,
+      "opaque": false
+    },
+    {
+      "id": "burnt_sienna",
+      "name": "Burnt Sienna",
+      "code": "PBr7",
+      "rw": [0.68, 0.27, 0.11],
+      "rb": [0.24, 0.085, 0.035],
+      "granulation": 0.65,
+      "opaque": false
+    },
+    {
+      "id": "viridian",
+      "name": "Viridian",
+      "code": "PG18",
+      "rw": [0.11, 0.56, 0.44],
+      "rb": [0.028, 0.14, 0.11],
+      "granulation": 0.70,
+      "opaque": false
+    },
+    {
+      "id": "paynes_grey",
+      "name": "Payne's Grey",
+      "code": "PB29+PBk9",
+      "rw": [0.13, 0.16, 0.23],
+      "rb": [0.032, 0.040, 0.058],
+      "granulation": 0.45,
+      "opaque": false
+    },
+    {
+      "id": "titanium_white",
+      "name": "Titanium White (Gouache)",
+      "code": "PW6",
+      "rw": [0.985, 0.980, 0.968],
+      "rb": [0.895, 0.885, 0.870],
+      "granulation": 0.06,
+      "opaque": true
+    }
+  ]
+}
