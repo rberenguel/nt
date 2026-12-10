@@ -219,6 +219,10 @@
 - url: extras/aquarelle/index.html
 - screens: 2
 
+## Mondrian
+- url: extras/mondrian/index.html
+- screens: 2
+
 ## Random
 - Matrix
 - Lightning
@@ -246,6 +250,7 @@
 - Florilegium
 - Alien
 - Aquarelle
+- Mondrian
 
 # 8 ball
 ## 8

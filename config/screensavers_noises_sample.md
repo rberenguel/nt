@@ -19,6 +19,7 @@
 ## `ca` [Caustics](#screensaver:Caustics)
 ## [Alien](#screensaver:Alien)
 ## [Aquarelle](#screensaver:Aquarelle)
+## [Mondrian](#screensaver:Mondrian)
 ## [Random](#screensaver:Random)
 
 ---
