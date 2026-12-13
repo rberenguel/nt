@@ -20,6 +20,9 @@
 ## [Alien](#screensaver:Alien)
 ## [Aquarelle](#screensaver:Aquarelle)
 ## [Mondrian](#screensaver:Mondrian)
+## [DEMM](#screensaver:DEMM)
+## [DEMM/J](#screensaver:DEMM/J)
+## [DEMM/M](#screensaver:DEMM/M)
 ## [Random](#screensaver:Random)
 
 ---

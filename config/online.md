@@ -223,6 +223,18 @@
 - url: extras/mondrian/index.html
 - screens: 2
 
+## DEMM
+- url: extras/demm/index.html
+- screens: 2
+
+## DEMM/J
+- url: extras/demm/index.html?mode=julia
+- screens: 2
+
+## DEMM/M
+- url: extras/demm/index.html?mode=mandelbrot
+- screens: 2
+
 ## Random
 - Matrix
 - Lightning
@@ -251,6 +263,7 @@
 - Alien
 - Aquarelle
 - Mondrian
+- DEMM
 
 # 8 ball
 ## 8
